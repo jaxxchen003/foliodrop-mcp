@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jaxxchen003/foliodrop",
+  "title": "FolioDrop",
+  "description": "Publish AI-made HTML pages to live URLs, read curated templates, and manage immutable revisions.",
+  "version": "1.0.0",
+  "websiteUrl": "https://foliodrop.app/ai",
+  "repository": {
+    "url": "https://github.com/jaxxchen003/foliodrop-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://foliodrop.app/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/jaxxchen003/foliodrop-mcp/main/logo-400x400.png",
+      "mimeType": "image/png",
+      "sizes": ["400x400"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://foliodrop.app/mcp"
+    }
+  ]
+}
